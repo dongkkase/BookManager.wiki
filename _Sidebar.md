@@ -19,6 +19,9 @@
   - [[알라딘 TTBKey|API-키-알라딘]]
   - [[Google Books API Key|API-키-Google-Books]]
   - [[Comic Vine API Key|API-키-Comic-Vine]]
+  - [[AI 원제 검색|AI-원제-검색]]
+  - [[Gemini API Key|API-키-Gemini]]
+  - [[OpenAI API Key|API-키-OpenAI]]
 
 ## 파일 유형별 가이드
 

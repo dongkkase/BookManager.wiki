@@ -16,6 +16,9 @@
 - [[공유 서버|공유-서버]]
 - [[업데이트 및 릴리즈 노트|업데이트-및-릴리즈-노트]]
 - [[환경 설정|환경-설정]]
+  - [[알라딘 TTBKey|API-키-알라딘]]
+  - [[Google Books API Key|API-키-Google-Books]]
+  - [[Comic Vine API Key|API-키-Comic-Vine]]
 
 ## 파일 유형별 가이드
 

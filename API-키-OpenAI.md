@@ -1,6 +1,6 @@
 # OpenAI API Key 발급 방법
 
-OpenAI를 사용해 AI 원제 검색을 하려면 OpenAI Platform에서 API Key를 만들어야 합니다.
+OpenAI를 사용해 AI 원제 검색 또는 내장 뷰어 OpenAI TTS를 쓰려면 OpenAI Platform에서 API Key를 만들어야 합니다.
 
 주의할 점이 있습니다. ChatGPT Plus, Pro 같은 ChatGPT 구독과 OpenAI API 사용은 별개입니다. ChatGPT 유료 구독이 있어도 API 사용을 위해서는 OpenAI Platform에서 API Key와 결제 설정이 필요할 수 있습니다.
 
@@ -68,11 +68,14 @@ OpenAI API는 사용량 기반 과금 방식입니다. 계정 상태에 따라 �
 7. 저장을 누릅니다.
 8. 메타데이터 관리 탭에서 AniList 또는 Comic Vine 검색을 테스트합니다.
 
+OpenAI TTS에만 사용할 경우에는 환경 설정의 TTS API Key 설정 탭에서 OpenAI TTS API Key 입력칸에 붙여 넣습니다. AI 원제 검색 API Key와 TTS API Key는 별도로 저장되므로 필요한 기능의 입력칸에 각각 넣어야 합니다.
+
 ## 잘 안 될 때
 
 - API Key가 sk-로 시작하는지 확인합니다.
 - 키 앞뒤에 빈칸이 들어가지 않았는지 확인합니다.
 - AI 모델 선택이 OpenAI인지 확인합니다.
+- OpenAI TTS가 안 되면 환경 설정의 TTS API Key 설정 탭에 키가 들어 있는지 확인합니다.
 - OpenAI Platform의 결제 설정이 완료됐는지 확인합니다.
 - 키를 잃어버렸다면 새 키를 만들어 다시 입력합니다.
 - BookManager 설정 저장 후 앱을 다시 실행해 봅니다.

@@ -1,6 +1,6 @@
 # Gemini API Key 발급 방법
 
-Gemini를 사용해 AI 원제 검색을 하려면 Google AI Studio에서 Gemini API Key를 만들어야 합니다.
+Gemini를 사용해 AI 표지 제목 검색을 하려면 Google AI Studio에서 Gemini API Key를 만들어야 합니다.
 
 이 문서는 컴퓨터 사용이 익숙하지 않은 사용자를 기준으로 설명합니다. Google 화면은 자주 바뀌므로 버튼 이름이 조금 다를 수 있습니다.
 
@@ -41,12 +41,11 @@ Gemini API Key는 보통 AIza로 시작하는 긴 문자열입니다. 일부만 
 
 1. BookManager를 엽니다.
 2. 환경 설정을 엽니다.
-3. API 및 검색 설정 탭으로 이동합니다.
-4. AI 원제 검색을 켭니다.
-5. AI 모델 선택을 Gemini로 둡니다.
-6. API Key 입력칸에 복사한 Gemini API Key를 붙여 넣습니다.
-7. 저장을 누릅니다.
-8. 메타데이터 관리 탭에서 AniList 또는 Comic Vine 검색을 테스트합니다.
+3. API 검색 설정 탭으로 이동합니다.
+4. AI 표지 제목 검색에서 AI 모델을 Gemini로 선택합니다.
+5. API Key 입력칸에 복사한 Gemini API Key를 붙여 넣습니다.
+6. 저장을 누릅니다.
+7. 메타데이터 관리의 검색 결과 창에서 AI 원제 찾기 버튼을 테스트합니다.
 
 ## 키가 만들어지지 않을 때
 
@@ -69,7 +68,7 @@ Google은 Gemini API 키 정책을 변경하고 있습니다. 공식 문서 기�
 
 Gemini API는 무료 사용량, 요금제, 지역 제한이 바뀔 수 있습니다. 결제 정보를 요구하는 화면이 나오면 내용을 충분히 확인한 뒤 진행하세요.
 
-원하지 않으면 AI 원제 검색을 끄고, AniList 또는 Comic Vine 검색어를 직접 입력해도 됩니다.
+원하지 않으면 AI 기능을 사용하지 않고 검색어를 직접 입력해도 됩니다.
 
 ## 잘 안 될 때
 

@@ -20,7 +20,7 @@
   - [[알라딘 TTBKey|API-키-알라딘]]
   - [[Google Books API Key|API-키-Google-Books]]
   - [[Comic Vine API Key|API-키-Comic-Vine]]
-  - [[AI 원제 검색|AI-원제-검색]]
+  - [[AI 표지 제목 검색|AI-원제-검색]]
   - [[Gemini API Key|API-키-Gemini]]
   - [[OpenAI API Key|API-키-OpenAI]]
 
@@ -28,6 +28,7 @@
 
 - [[만화책 관리|만화책-관리]]
 - [[전자책 관리|전자책-관리]]
+- [[오디오북 관리|오디오북-관리]]
 
 ## 기타
 

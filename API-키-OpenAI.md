@@ -67,14 +67,14 @@ OpenAI API는 사용량 기반 과금 방식입니다. 계정 상태에 따라 �
 6. 저장을 누릅니다.
 7. 메타데이터 관리의 검색 결과 창에서 AI 원제 찾기 버튼을 테스트합니다.
 
-OpenAI TTS에만 사용할 경우에는 환경 설정의 TTS API Key 설정 탭에서 OpenAI TTS API Key 입력칸에 붙여 넣습니다. AI 표지 제목 검색 API Key와 TTS API Key는 별도로 저장되므로 필요한 기능의 입력칸에 각각 넣어야 합니다.
+OpenAI TTS에만 사용할 경우에는 환경 설정의 TTS 설정 탭에서 OpenAI TTS API Key 입력칸에 붙여 넣습니다. AI 표지 제목 검색 API Key와 TTS API Key는 별도로 저장되므로 필요한 기능의 입력칸에 각각 넣어야 합니다. API Key 없이 로컬에서 음성을 생성하려면 같은 탭에서 Supertonic 3 모델을 설치할 수 있습니다.
 
 ## 잘 안 될 때
 
 - API Key가 sk-로 시작하는지 확인합니다.
 - 키 앞뒤에 빈칸이 들어가지 않았는지 확인합니다.
 - AI 모델 선택이 OpenAI인지 확인합니다.
-- OpenAI TTS가 안 되면 환경 설정의 TTS API Key 설정 탭에 키가 들어 있는지 확인합니다.
+- OpenAI TTS가 안 되면 환경 설정의 TTS 설정 탭에 키가 들어 있는지 확인합니다.
 - OpenAI Platform의 결제 설정이 완료됐는지 확인합니다.
 - 키를 잃어버렸다면 새 키를 만들어 다시 입력합니다.
 - BookManager 설정 저장 후 앱을 다시 실행해 봅니다.
